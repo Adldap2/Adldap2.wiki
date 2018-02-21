@@ -1,3 +1,5 @@
+# Composer
+
 Adldap2 uses [Composer](https://getcomposer.org) for installation.
 
 Once you have composer installed, run the following command in the root directory of your project:
