@@ -22,7 +22,7 @@ Much of the API was constructed with Ruby's ActiveRecord and Laravel's Eloquent 
 
 Working with LDAP in PHP can be a messy endeavor, especially when using multiple connections, creating and managing entities, performing moves, resetting passwords, and performing ACL modifications to user accounts.
 
-Wrapper classes are usually always created in PHP applications.
+Wrapper classes for LDAP are usually always created in PHP applications.
 
 Adldap2 allows you to easily manage the above problems without reinventing the wheel for every project.
 
